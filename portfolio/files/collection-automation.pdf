@@ -1,0 +1,102 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [7 0 R 9 0 R 11 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Length 1125 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Duplicate webhook guard) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Automation) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Keep one event per stable ID; route inconsistent replays to review.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"id": "e1", "amount": 100}, {"id": "e1", "amount": 100}, {"id": "e2", "amount": 200},) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ({"id": "e2", "amount": 250}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"accepted": ["e1"], "identicalReplays": 1, "review": ["e2"]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 494 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 476 Td (A local model of duplicate handling, not a live webhook endpoint.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1250 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Accepted quote rescue) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Automation) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Stop quote reminders on acceptance, a dispute, or a request to talk.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"id": "Q1", "status": "accepted"}, {"id": "Q2", "status": "no_reply"}, {"id": "Q3",) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ("status": "call"}, {"id": "Q4", "status": "disputed"}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"followUp": ["Q2"], "bookingOwner": [{"id": "Q1", "owner": "Office"}], "callBack":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td (["Q3"], "review": ["Q4"]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 482 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 464 Td (No messages are sent. The sample assumes statuses are already captured.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 1361 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Enquiry routing and exceptions) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Automation) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Route complete submissions and hold incomplete ones for review.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"id": "L1", "type": "plumbing", "postcode": "5000", "reply": true}, {"id": "L2", "type":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ("electrical", "postcode": "", "reply": true}, {"id": "L3", "type": "cleaning", "postcode":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 574 Td ("5001", "reply": true}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 539 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td ([{"id": "L1", "queue": "Plumbing desk"}, {"id": "L2", "queue": "Manual review"}, {"id":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 507 Td ("L3", "queue": "General enquiries"}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 470 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 452 Td (Routing is simulated; nothing is written to a CRM.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 10 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000279 00000 n 
+0000000347 00000 n 
+0000001524 00000 n 
+0000001670 00000 n 
+0000002972 00000 n 
+0000003118 00000 n 
+0000004532 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4680
+%%EOF

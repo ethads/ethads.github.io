@@ -1,0 +1,4 @@
+import {samples} from './data.mjs';
+import {workflow} from './workflow.mjs';
+const categories={'Data cleanup':'Data & spreadsheets','Invoice reconciliation':'Data & spreadsheets','Inventory & listings':'Data & spreadsheets','Spreadsheet reporting':'Data & spreadsheets','Document processing':'Data & spreadsheets','Analytics & reporting':'Data & spreadsheets'};
+export const examples=[...workflow,...samples.map(s=>({...s,example:s.input,category:categories[s.category]??'Data & spreadsheets',limit:({ 'pdf-text-table':'Starts from supplied text transcribed from a PDF, not raw PDF or OCR.', 'spreadsheet-pivot':'Calculates a pivot-style output here; not an Excel upload or macro.', 'kpi-summary':'Calculated from sample rows; not live business performance.'})[s.id]??'Runs on fictional inputs; no live records or connected systems.'}))];

@@ -1,0 +1,526 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 20 /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Length 1125 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Duplicate webhook guard) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Automation) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Keep one event per stable ID; route inconsistent replays to review.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"id": "e1", "amount": 100}, {"id": "e1", "amount": 100}, {"id": "e2", "amount": 200},) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ({"id": "e2", "amount": 250}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"accepted": ["e1"], "identicalReplays": 1, "review": ["e2"]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 494 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 476 Td (A local model of duplicate handling, not a live webhook endpoint.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1250 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Accepted quote rescue) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Automation) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Stop quote reminders on acceptance, a dispute, or a request to talk.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"id": "Q1", "status": "accepted"}, {"id": "Q2", "status": "no_reply"}, {"id": "Q3",) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ("status": "call"}, {"id": "Q4", "status": "disputed"}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"followUp": ["Q2"], "bookingOwner": [{"id": "Q1", "owner": "Office"}], "callBack":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td (["Q3"], "review": ["Q4"]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 482 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 464 Td (No messages are sent. The sample assumes statuses are already captured.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 1361 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Enquiry routing and exceptions) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Automation) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Route complete submissions and hold incomplete ones for review.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"id": "L1", "type": "plumbing", "postcode": "5000", "reply": true}, {"id": "L2", "type":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ("electrical", "postcode": "", "reply": true}, {"id": "L3", "type": "cleaning", "postcode":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 574 Td ("5001", "reply": true}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 539 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td ([{"id": "L1", "queue": "Plumbing desk"}, {"id": "L2", "queue": "Manual review"}, {"id":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 507 Td ("L3", "queue": "General enquiries"}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 470 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 452 Td (Routing is simulated; nothing is written to a CRM.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 1087 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Inbox triage queue) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Admin) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Separate actionable items, overdue commitments and FYIs.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"id": "E1", "action": true, "days": 0}, {"id": "E2", "action": false, "days": -2},) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ({"id": "E3", "action": true, "days": -1}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"overdue": ["E3"], "next": ["E1"], "fyi": ["E2"]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 494 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 476 Td (Uses supplied task labels, not a connected inbox.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 1305 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (CRM import preview) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Admin) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Normalise matching keys without silently merging conflicting records.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"name": "Kim", "email": " [sample email] "}, {"name": "Kim", "email": "[sample email]"},) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ({"name": "Jo", "email": "[sample email]"}, {"name": "Ari", "email": ""}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"ready": [], "review": [{"name": "Ari", "reason": "missing or invalid email"}, {"email":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td ("[sample email]", "names": ["Kim", "Jo"], "reason": "conflicting names"}]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 482 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 464 Td (Preview only; no CRM write or email validation service.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 1249 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Forms delivery QA) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Web & QA) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Grade validation, receipt and inbox evidence separately.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"name": "Incomplete submission blocked", "ok": true}, {"name": "Valid submission) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td (receives confirmation", "ok": true}, {"name": "Matched receipt in inbox", "ok": false}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"passed": 2, "failed": ["Matched receipt in inbox"], "ready": false}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 494 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 476 Td (Processes a fictional QA transcript. Actual website delivery needs an authorised) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 460 Td (controlled send.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 1107 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Landing page readiness audit) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Web & QA) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Turn supplied observations into prioritised actions.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ({"h1": 2, "canonical": false, "mobileOverflow": true, "ctaFound": true}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 563 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 543 Td ({"blockers": ["Remove mobile overflow"], "next": ["Use one primary heading", "Add) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td (canonical URL"]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 494 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 476 Td (Fixture-based audit, not a claim about SEO results or live traffic.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 1033 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Trade quote estimator) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Web & QA) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Calculate a transparent price range with integer-cent arithmetic.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ({"hours": 3, "rate": 8500, "materials": 2400, "contingencyPct": 10}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 563 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 543 Td ({"labour": "$255.00", "materials": "$24.00", "range": ["$279.00", "$306.90"]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 506 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 488 Td (Estimator prototype, not a binding quote or GST calculation.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Length 1251 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Release acceptance matrix) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Web & QA) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Hold a release when a mandatory test fails or is unverified.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"name": "Mobile layout", "required": true, "result": "pass"}, {"name": "Owner can) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td (submit", "required": true, "result": "unknown"}, {"name": "Footer style", "required":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 574 Td (false, "result": "fail"}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 539 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td ({"publish": false, "blocking": ["Owner can submit"], "optional": ["Footer style"]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 482 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 464 Td (Software QA specimen, not a live release sign-off.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 22 0 R >>
+endobj
+24 0 obj
+<< /Length 1316 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Quote follow-up message kit) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Content & Growth) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Generate a restrained draft only when the quote is still waiting.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ({"customer": "Jamie", "job": "drain repair", "quote": "Q-204", "status": "waiting"}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 563 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 543 Td ({"subject": "Checking in on quote Q-204", "body": "Hi Jamie, just checking whether you had) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td (any questions about the drain repair quote. If you would like to go ahead or the timing) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td (has changed, just reply and let me know."}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 482 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 464 Td (Fictional names. Generates copy locally without scheduling or sending it.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 1074 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Campaign URL builder) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Content & Growth) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Build consistent campaign parameters and reject insecure URLs.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ({"url": "[sample URL]", "source": "LinkedIn", "medium": "Organic Social", "campaign":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ("December Quote Guide"}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"url": "[sample URL]"}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 494 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 476 Td (Does not publish or track visits. Example domain is reserved.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 26 0 R >>
+endobj
+28 0 obj
+<< /Length 1375 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Social performance readout) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Content & Growth) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Compare saves and shares per reach without mistaking them for sales.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"post": "Quote checklist", "reach": 240, "saves": 18, "shares": 6}, {"post": "Invoice) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td (tip", "reach": 400, "saves": 12, "shares": 4}, {"post": "New draft", "reach": 0, "saves":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 574 Td (0, "shares": 0}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 539 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td ([{"post": "Quote checklist", "saveSharePct": 10}, {"post": "Invoice tip", "saveSharePct":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 507 Td (4}, {"post": "New draft", "saveSharePct": null}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 470 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 452 Td (Fictional engagement, no audience or revenue promises.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 28 0 R >>
+endobj
+30 0 obj
+<< /Length 1423 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Executive update slides) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Content & Growth) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Turn a weekly task summary into a three-slide briefing with decision next.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ({"received": 18, "closed": 12, "blocked": 2, "next": "Assign an owner for the two) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td (blockers"}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"slides": [{"title": "Work received", "key": "18"}, {"title": "Work completed", "key":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td ("12", "note": "Counts describe this fixture, not a conversion rate."}, {"title": "Decision) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 507 Td (needed", "key": "Assign an owner for the two blockers", "openBlockers": 2}]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 470 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 452 Td (Slide structure generated from sample inputs; not a claim of historical performance.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 30 0 R >>
+endobj
+32 0 obj
+<< /Length 1316 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (WordPress enquiry-validation plugin) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Web & QA) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Try the validation rule, then download a real PHP shortcode plugin with a local-only) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 641 Td (preview.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 602 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 582 Td ({"name": "Casey Example", "email": "[sample email]", "enquiry": "Please quote for) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 570 Td (replacing a fictional tap."}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 535 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 515 Td ({"valid": true, "errors": [], "sent": false, "saved": false}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 478 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 460 Td (PHP lint, WordPress API stubs and browser-logic fixtures passed. Not tested on a full) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 444 Td (WordPress install or deployed for a client.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 32 0 R >>
+endobj
+34 0 obj
+<< /Length 1538 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Clean a messy customer CSV) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Data & spreadsheets) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Preserve customer IDs, normalise whitespace and email case, and separate invalid and) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 641 Td (duplicate rows instead of silently dropping them.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 602 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 582 Td (customer_id,name,email) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 570 Td (001," Lee, Jo ",[sample email]) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 558 Td (001,"Lee, Jo",[sample email]) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 546 Td (002,Alex,bad) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 511 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 491 Td ({"clean": [{"customer_id": "001", "name": "Lee, Jo", "email": "[sample email]"}],) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 479 Td ("exceptions": [{"record": 3, "reason": "duplicate"}, {"record": 4, "reason": "invalid) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 467 Td (email"}]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 430 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 412 Td (Runs on fictional inputs; no live records or connected systems.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 34 0 R >>
+endobj
+36 0 obj
+<< /Length 1779 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Match jobs to invoices) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Data & spreadsheets) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Match on job ID, report missing or multiple invoices, and retain unknown invoice references) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 641 Td (for review.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 602 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 582 Td ({"jobs": [{"id": "J-01", "expected": 7200}, {"id": "J-02", "expected": 12500}, {"id":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 570 Td ("J-03", "expected": 9000}], "invoices": [{"id": "I-11", "job": "J-01", "amount": 7200},) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 558 Td ({"id": "I-12", "job": "J-03", "amount": 9000}, {"id": "I-13", "job": "J-03", "amount":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 546 Td (9000}, {"id": "I-14", "job": "J-99", "amount": 3200}]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 511 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 491 Td ({"matched": [{"job": "J-01", "invoice": "I-11"}], "exceptions": [{"job": "J-02", "reason":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 479 Td ("missing"}, {"job": "J-03", "reason": "multiple", "invoices": ["I-12", "I-13"]}, {"job":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 467 Td ("J-99", "invoice": "I-14", "reason": "unknown job"}]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 430 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 412 Td (Runs on fictional inputs; no live records or connected systems.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 36 0 R >>
+endobj
+38 0 obj
+<< /Length 1562 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Compare stock counts) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Data & spreadsheets) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Compare system and counted stock by exact SKU, flag duplicate or missing counts, and expose) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 641 Td (unexpected stock.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 602 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 582 Td ({"system": [{"sku": "0007", "qty": 8}, {"sku": "0008", "qty": 1}, {"sku": "0009", "qty":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 570 Td (2}], "counted": [{"sku": "0007", "qty": 5}, {"sku": "0008", "qty": 1}, {"sku": "0010",) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 558 Td ("qty": 4}]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 523 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 503 Td ({"variances": [{"sku": "0007", "system": 8, "counted": 5, "delta": -3}], "matched": 1,) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 491 Td ("exceptions": [{"sku": "0009", "reason": "not counted"}, {"sku": "0010", "reason": "not in) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 479 Td (system"}]}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 442 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 424 Td (Runs on fictional inputs; no live records or connected systems.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+39 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 38 0 R >>
+endobj
+40 0 obj
+<< /Length 1490 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Build a weekly sales pivot) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Data & spreadsheets) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Aggregate fictional order rows by branch and service using exact cents, with branch totals.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"branch": "North", "service": "Install", "cents": 5100}, {"branch": "North", "service":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ("Repair", "cents": 2400}, {"branch": "North", "service": "Install", "cents": 900},) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 574 Td ({"branch": "South", "service": "Repair", "cents": 6000}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 539 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td ({"columns": ["Install", "Repair"], "rows": [{"branch": "North", "amounts": [6000, 2400],) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 507 Td ("total": 8400}, {"branch": "South", "amounts": [0, 6000], "total": 6000}], "total": 14400}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 470 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 452 Td (Calculates a pivot-style output here; not an Excel upload or macro.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 40 0 R >>
+endobj
+42 0 obj
+<< /Length 1606 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Turn transcribed invoice lines into a table) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Data & spreadsheets) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Parse a supplied fictional PDF transcription, convert amounts to cents, and preserve) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 641 Td (unreadable or unsupported rows for review. This does not read the PDF itself or perform) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 625 Td (OCR.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 586 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 566 Td (0042 | Fasteners | $12.40) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 554 Td (0043 | Brackets | unreadable) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 542 Td (0044 | Seal | $7.90) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 507 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 487 Td ({"rows": [{"code": "0042", "item": "Fasteners", "cents": 1240}, {"code": "0044", "item":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 475 Td ("Seal", "cents": 790}], "exceptions": [{"line": 2, "reason": "unreadable or unsupported) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 463 Td (row"}], "total": 2030}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 426 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 408 Td (Starts from supplied text transcribed from a PDF, not raw PDF or OCR.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+43 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 42 0 R >>
+endobj
+44 0 obj
+<< /Length 1523 >>
+stream
+0.08 0.23 0.19 rg 0 750 612 42 re f
+1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Create a quote-to-invoice KPI snapshot) Tj ET
+0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Data & spreadsheets) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Calculate acceptance and payment collection using explicit denominators; return null when) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 641 Td (the rate cannot be computed.) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 602 Td (INPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 582 Td ([{"quote": "accepted", "invoiced": 17000, "paid": 9000}, {"quote": "accepted", "invoiced":) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 570 Td (3000, "paid": 3000}, {"quote": "declined", "invoiced": 0, "paid": 0}, {"quote": "open",) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 558 Td ("invoiced": 0, "paid": 0}]) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 523 Td (VERIFIED FIXTURE OUTPUT) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 503 Td ({"quotes": 4, "decided": 3, "accepted": 2, "acceptancePct": 66.7, "invoicedCents": 20000,) Tj ET
+0.10 0.14 0.13 rg BT /F5 9 Tf 44 491 Td ("paidCents": 12000, "outstandingCents": 8000, "collectionPct": 60}) Tj ET
+0.08 0.32 0.23 rg BT /F4 11 Tf 44 454 Td (WHAT THIS DOES NOT PROVE) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 44 436 Td (Calculated from sample rows; not live business performance.) Tj ET
+0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+endstream
+endobj
+45 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 44 0 R >>
+endobj
+xref
+0 46
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000254 00000 n 
+0000000324 00000 n 
+0000000399 00000 n 
+0000000467 00000 n 
+0000001644 00000 n 
+0000001790 00000 n 
+0000003092 00000 n 
+0000003238 00000 n 
+0000004652 00000 n 
+0000004800 00000 n 
+0000005940 00000 n 
+0000006088 00000 n 
+0000007446 00000 n 
+0000007594 00000 n 
+0000008896 00000 n 
+0000009044 00000 n 
+0000010204 00000 n 
+0000010352 00000 n 
+0000011438 00000 n 
+0000011586 00000 n 
+0000012890 00000 n 
+0000013038 00000 n 
+0000014407 00000 n 
+0000014555 00000 n 
+0000015682 00000 n 
+0000015830 00000 n 
+0000017258 00000 n 
+0000017406 00000 n 
+0000018882 00000 n 
+0000019030 00000 n 
+0000020399 00000 n 
+0000020547 00000 n 
+0000022138 00000 n 
+0000022286 00000 n 
+0000024118 00000 n 
+0000024266 00000 n 
+0000025881 00000 n 
+0000026029 00000 n 
+0000027572 00000 n 
+0000027720 00000 n 
+0000029379 00000 n 
+0000029527 00000 n 
+0000031103 00000 n 
+trailer
+<< /Size 46 /Root 1 0 R >>
+startxref
+31251
+%%EOF
