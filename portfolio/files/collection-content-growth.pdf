@@ -16,89 +16,134 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
 endobj
 6 0 obj
-<< /Length 1316 >>
+<< /Length 1528 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Quote follow-up message kit) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Content & Growth) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Generate a restrained draft only when the quote is still waiting.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ({"customer": "Jamie", "job": "drain repair", "quote": "Q-204", "status": "waiting"}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 563 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 543 Td ({"subject": "Checking in on quote Q-204", "body": "Hi Jamie, just checking whether you had) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td (any questions about the drain repair quote. If you would like to go ahead or the timing) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td (has changed, just reply and let me know."}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 482 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 464 Td (Fictional names. Generates copy locally without scheduling or sending it.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  CONTENT & GROWTH) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (I don't know what to send after a quote) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 656 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 632 Td (Jamie hasn't responded to a drain repair quote. A simple nudge is enough.) Tj ET
+0.90 0.96 0.93 rg 44 542 524 57 re f
+0.10 0.36 0.25 rg 44 542 4 57 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 580 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 557 Td (A short, specific reminder is drafted. Nothing is sent.) Tj ET
+0.08 0.23 0.19 rg 44 481 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 493 Td (CONTEXT) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 493 Td (DRAFT) Tj ET
+0.95 0.96 0.95 rg 44 447 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 464 Td (Subject) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 464 Td (Checking in on quote Q-204) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 430 Td (Opening) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 430 Td (Hi Jamie, just checking whether you had any) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 414 Td (questions about the drain repair quote.) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 365 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 342 Td (Gives the office something useful to send without treating an accepted) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 323 Td (quote as overdue.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 7 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 6 0 R >>
 endobj
 8 0 obj
-<< /Length 1074 >>
+<< /Length 1745 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Campaign URL builder) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Content & Growth) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Build consistent campaign parameters and reject insecure URLs.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ({"url": "[sample URL]", "source": "LinkedIn", "medium": "Organic Social", "campaign":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ("December Quote Guide"}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"url": "[sample URL]"}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 494 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 476 Td (Does not publish or track visits. Example domain is reserved.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  CONTENT & GROWTH) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (I can't tell where people found my) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 679 Td (website) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 629 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 605 Td (A guide is shared on LinkedIn. The team wants to tell those visits apart) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 586 Td (from other traffic.) Tj ET
+0.90 0.96 0.93 rg 44 473 524 80 re f
+0.10 0.36 0.25 rg 44 473 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 534 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 511 Td (The link keeps its existing referral tag and gains three) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 488 Td (consistent tracking labels.) Tj ET
+0.08 0.23 0.19 rg 44 412 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 424 Td (LABEL) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 424 Td (VALUE) Tj ET
+0.95 0.96 0.95 rg 44 378 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 395 Td (Source) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 395 Td (LinkedIn) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 361 Td (Channel) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 361 Td (Organic social) Tj ET
+0.95 0.96 0.95 rg 44 310 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 327 Td (Campaign) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 327 Td (December quote guide) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 278 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 255 Td (Makes later traffic reporting easier. The sample does not record visits or) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 236 Td (sales.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 9 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 8 0 R >>
 endobj
 10 0 obj
-<< /Length 1375 >>
+<< /Length 1701 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Social performance readout) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Content & Growth) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Compare saves and shares per reach without mistaking them for sales.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"post": "Quote checklist", "reach": 240, "saves": 18, "shares": 6}, {"post": "Invoice) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td (tip", "reach": 400, "saves": 12, "shares": 4}, {"post": "New draft", "reach": 0, "saves":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 574 Td (0, "shares": 0}]) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 539 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td ([{"post": "Quote checklist", "saveSharePct": 10}, {"post": "Invoice tip", "saveSharePct":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 507 Td (4}, {"post": "New draft", "saveSharePct": null}]) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 470 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 452 Td (Fictional engagement, no audience or revenue promises.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  CONTENT & GROWTH) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (Which social posts are actually worth) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 679 Td (repeating?) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 629 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 605 Td (The invoice tip reached more people than the quote checklist. Which was) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 586 Td (more useful to those who saw it?) Tj ET
+0.90 0.96 0.93 rg 44 473 524 80 re f
+0.10 0.36 0.25 rg 44 473 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 534 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 511 Td (The checklist attracted more saves and shares per person) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 488 Td (reached.) Tj ET
+0.08 0.23 0.19 rg 44 412 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 424 Td (POST) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 424 Td (SAVES AND SHARES PER 100 REACHED) Tj ET
+0.95 0.96 0.95 rg 44 378 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 395 Td (Quote checklist) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 395 Td (10) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 361 Td (Invoice tip) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 361 Td (4) Tj ET
+0.95 0.96 0.95 rg 44 310 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 327 Td (Unpublished draft) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 327 Td (Not measured) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 278 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 255 Td (Shows which post to test again without calling engagement revenue.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 11 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 10 0 R >>
 endobj
 12 0 obj
-<< /Length 1423 >>
+<< /Length 1749 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Executive update slides) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Content & Growth) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Turn a weekly task summary into a three-slide briefing with decision next.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ({"received": 18, "closed": 12, "blocked": 2, "next": "Assign an owner for the two) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td (blockers"}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"slides": [{"title": "Work received", "key": "18"}, {"title": "Work completed", "key":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td ("12", "note": "Counts describe this fixture, not a conversion rate."}, {"title": "Decision) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 507 Td (needed", "key": "Assign an owner for the two blockers", "openBlockers": 2}]}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 470 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 452 Td (Slide structure generated from sample inputs; not a claim of historical performance.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  CONTENT & GROWTH) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (I need a short update for the weekly) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 679 Td (meeting) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 629 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 605 Td (The team needs three slides for a weekly meeting, with a decision at the) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 586 Td (end.) Tj ET
+0.90 0.96 0.93 rg 44 473 524 80 re f
+0.10 0.36 0.25 rg 44 473 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 534 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 511 Td (The outline ends with a specific decision, not another status) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 488 Td (slide.) Tj ET
+0.08 0.23 0.19 rg 44 412 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 424 Td (SLIDE) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 424 Td (WHAT IT SAYS) Tj ET
+0.95 0.96 0.95 rg 44 378 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 395 Td (Work received) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 395 Td (18 items) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 361 Td (Work completed) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 361 Td (12 items) Tj ET
+0.95 0.96 0.95 rg 44 310 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 327 Td (Decision needed) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 327 Td (Assign an owner for two blockers) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 278 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 255 Td (Turns activity into a short briefing. This is a slide outline, not a slide) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 236 Td (file.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 13 0 obj
@@ -113,15 +158,15 @@ xref
 0000000211 00000 n 
 0000000286 00000 n 
 0000000354 00000 n 
-0000001722 00000 n 
-0000001868 00000 n 
-0000002994 00000 n 
-0000003140 00000 n 
-0000004568 00000 n 
-0000004716 00000 n 
-0000006192 00000 n 
+0000001934 00000 n 
+0000002080 00000 n 
+0000003877 00000 n 
+0000004023 00000 n 
+0000005777 00000 n 
+0000005925 00000 n 
+0000007727 00000 n 
 trailer
 << /Size 14 /Root 1 0 R >>
 startxref
-6340
+7875
 %%EOF

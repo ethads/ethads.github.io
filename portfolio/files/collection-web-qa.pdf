@@ -16,108 +16,170 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
 endobj
 6 0 obj
-<< /Length 1249 >>
+<< /Length 1812 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Forms delivery QA) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Web & QA) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Grade validation, receipt and inbox evidence separately.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"name": "Incomplete submission blocked", "ok": true}, {"name": "Valid submission) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td (receives confirmation", "ok": true}, {"name": "Matched receipt in inbox", "ok": false}]) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"passed": 2, "failed": ["Matched receipt in inbox"], "ready": false}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 494 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 476 Td (Processes a fictional QA transcript. Actual website delivery needs an authorised) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 460 Td (controlled send.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  WEB & QA) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (My website says sent but I never get) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 679 Td (the enquiry) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 629 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 605 Td (A form rejects blank submissions and shows a confirmation, but the team) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 586 Td (cannot find the test message.) Tj ET
+0.90 0.96 0.93 rg 44 473 524 80 re f
+0.10 0.36 0.25 rg 44 473 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 534 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 511 Td (Hold release: the confirmation screen is not proof the inbox) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 488 Td (received it.) Tj ET
+0.08 0.23 0.19 rg 44 412 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 424 Td (EVIDENCE SUPPLIED) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 424 Td (RESULT) Tj ET
+0.95 0.96 0.95 rg 44 378 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 395 Td (Invalid submission blocked) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 395 Td (Pass) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 361 Td (Confirmation screen appeared) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 361 Td (Pass) Tj ET
+0.95 0.96 0.95 rg 44 310 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 327 Td (Matching inbox receipt) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 327 Td (Not found) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 278 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 255 Td (Makes clear which check failed and why the site is not ready. It reads test) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 236 Td (results; it does not send a test.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 7 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 6 0 R >>
 endobj
 8 0 obj
-<< /Length 1107 >>
+<< /Length 1747 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Landing page readiness audit) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Web & QA) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Turn supplied observations into prioritised actions.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ({"h1": 2, "canonical": false, "mobileOverflow": true, "ctaFound": true}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 563 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 543 Td ({"blockers": ["Remove mobile overflow"], "next": ["Use one primary heading", "Add) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td (canonical URL"]}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 494 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 476 Td (Fixture-based audit, not a claim about SEO results or live traffic.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  WEB & QA) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (My website doesn't fit on a phone) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 656 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 632 Td (A sample landing page has a working call to action but runs off the edge of) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 613 Td (a phone screen.) Tj ET
+0.90 0.96 0.93 rg 44 500 524 80 re f
+0.10 0.36 0.25 rg 44 500 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 561 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 538 Td (Fix the phone layout first. Then clean up the page headings) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 515 Td (and canonical URL.) Tj ET
+0.08 0.23 0.19 rg 44 439 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 451 Td (OBSERVATION) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 451 Td (PRIORITY) Tj ET
+0.95 0.96 0.95 rg 44 405 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 422 Td (Content spills off screen) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 422 Td (Fix before launch) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 388 Td (Two main headings) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 388 Td (Tidy next) Tj ET
+0.95 0.96 0.95 rg 44 337 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 354 Td (No preferred page address) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 354 Td (Add canonical URL) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 305 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 282 Td (Turns a checklist into a repair list. The observations are supplied, not) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 263 Td (collected from a live site.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 9 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 8 0 R >>
 endobj
 10 0 obj
-<< /Length 1033 >>
+<< /Length 1625 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Trade quote estimator) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Web & QA) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Calculate a transparent price range with integer-cent arithmetic.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ({"hours": 3, "rate": 8500, "materials": 2400, "contingencyPct": 10}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 563 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 543 Td ({"labour": "$255.00", "materials": "$24.00", "range": ["$279.00", "$306.90"]}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 506 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 488 Td (Estimator prototype, not a binding quote or GST calculation.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  WEB & QA) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (I need to show how a quote adds up) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 656 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 632 Td (A three-hour job needs materials. The customer wants a range before) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 613 Td (booking.) Tj ET
+0.90 0.96 0.93 rg 44 500 524 80 re f
+0.10 0.36 0.25 rg 44 500 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 561 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 538 Td (The estimate is $279-$306.90, with labour and materials shown) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 515 Td (separately.) Tj ET
+0.08 0.23 0.19 rg 44 439 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 451 Td (COST COMPONENT) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 451 Td (DEMO AMOUNT) Tj ET
+0.95 0.96 0.95 rg 44 405 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 422 Td (Labour: 3 hours at $85) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 422 Td ($255.00) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 388 Td (Materials) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 388 Td ($24.00) Tj ET
+0.95 0.96 0.95 rg 44 337 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 354 Td (Allowance at the upper end) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 354 Td ($27.90) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 305 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 282 Td (Makes the range explainable. It is not a quote and does not calculate GST.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 11 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 10 0 R >>
 endobj
 12 0 obj
-<< /Length 1251 >>
+<< /Length 1656 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Release acceptance matrix) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Web & QA) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Hold a release when a mandatory test fails or is unverified.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"name": "Mobile layout", "required": true, "result": "pass"}, {"name": "Owner can) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td (submit", "required": true, "result": "unknown"}, {"name": "Footer style", "required":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 574 Td (false, "result": "fail"}]) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 539 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 519 Td ({"publish": false, "blocking": ["Owner can submit"], "optional": ["Footer style"]}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 482 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 464 Td (Software QA specimen, not a live release sign-off.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  WEB & QA) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (I'm not sure the new website is ready) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 679 Td (to go live) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 629 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 605 Td (A site looks right on mobile, but the owner's ability to submit has not) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 586 Td (been verified.) Tj ET
+0.90 0.96 0.93 rg 44 496 524 57 re f
+0.10 0.36 0.25 rg 44 496 4 57 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 534 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 511 Td (Hold the release until the owner submission test is checked.) Tj ET
+0.08 0.23 0.19 rg 44 435 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 447 Td (CHECK) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 447 Td (RELEASE DECISION) Tj ET
+0.95 0.96 0.95 rg 44 401 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 418 Td (Mobile layout passed) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 418 Td (Ready on this check) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 384 Td (Owner submission unverified) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 384 Td (Blocks release) Tj ET
+0.95 0.96 0.95 rg 44 333 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 350 Td (Footer styling failed) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 350 Td (Optional follow-up) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 301 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 278 Td (Separates a genuine go-live risk from a cosmetic issue.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 13 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F3 3 0 R /F4 4 0 R /F5 5 0 R >> >> /Contents 12 0 R >>
 endobj
 14 0 obj
-<< /Length 1316 >>
+<< /Length 1798 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (WordPress enquiry-validation plugin) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Web & QA) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Try the validation rule, then download a real PHP shortcode plugin with a local-only) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 641 Td (preview.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 602 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 582 Td ({"name": "Casey Example", "email": "[sample email]", "enquiry": "Please quote for) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 570 Td (replacing a fictional tap."}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 535 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 515 Td ({"valid": true, "errors": [], "sent": false, "saved": false}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 478 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 460 Td (PHP lint, WordPress API stubs and browser-logic fixtures passed. Not tested on a full) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 444 Td (WordPress install or deployed for a client.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  WEB & QA) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (My WordPress form lets missing details) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 679 Td (through) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 629 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 605 Td (A WordPress site needs a way to show which enquiry details are missing) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 586 Td (before launch.) Tj ET
+0.90 0.96 0.93 rg 44 473 524 80 re f
+0.10 0.36 0.25 rg 44 473 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 534 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 511 Td (The sample enquiry passes local validation. Nothing is sent or) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 488 Td (stored.) Tj ET
+0.08 0.23 0.19 rg 44 412 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 424 Td (FIELD) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 424 Td (WHAT THE PROTOTYPE CHECKS) Tj ET
+0.95 0.96 0.95 rg 44 378 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 395 Td (Name) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 395 Td (Present and within length limit) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 361 Td (Email) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 361 Td (Looks like an email address) Tj ET
+0.95 0.96 0.95 rg 44 310 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 327 Td (Enquiry) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 327 Td (Long enough to be useful) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 278 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 255 Td (Shows a downloadable shortcode prototype and its checks. It is not verified) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 236 Td (on a full WordPress install.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 15 0 obj
@@ -132,17 +194,17 @@ xref
 0000000218 00000 n 
 0000000293 00000 n 
 0000000361 00000 n 
-0000001662 00000 n 
-0000001808 00000 n 
-0000002967 00000 n 
-0000003113 00000 n 
-0000004199 00000 n 
-0000004347 00000 n 
-0000005651 00000 n 
-0000005799 00000 n 
-0000007168 00000 n 
+0000002225 00000 n 
+0000002371 00000 n 
+0000004170 00000 n 
+0000004316 00000 n 
+0000005994 00000 n 
+0000006142 00000 n 
+0000007851 00000 n 
+0000007999 00000 n 
+0000009850 00000 n 
 trailer
 << /Size 16 /Root 1 0 R >>
 startxref
-7316
+9998
 %%EOF

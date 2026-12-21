@@ -16,26 +16,37 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
 endobj
 6 0 obj
-<< /Length 1606 >>
+<< /Length 1877 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Turn transcribed invoice lines into a table) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Data & spreadsheets) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Parse a supplied fictional PDF transcription, convert amounts to cents, and preserve) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 641 Td (unreadable or unsupported rows for review. This does not read the PDF itself or perform) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 625 Td (OCR.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 586 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 566 Td (0042 | Fasteners | $12.40) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 554 Td (0043 | Brackets | unreadable) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 542 Td (0044 | Seal | $7.90) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 507 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 487 Td ({"rows": [{"code": "0042", "item": "Fasteners", "cents": 1240}, {"code": "0044", "item":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 475 Td ("Seal", "cents": 790}], "exceptions": [{"line": 2, "reason": "unreadable or unsupported) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 463 Td (row"}], "total": 2030}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 426 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 408 Td (Starts from supplied text transcribed from a PDF, not raw PDF or OCR.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  DATA & SPREADSHEETS) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (I need a supplier table in a) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 679 Td (spreadsheet) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 629 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 605 Td (Someone copied a supplier table out of a PDF. One line no longer makes) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 586 Td (sense.) Tj ET
+0.90 0.96 0.93 rg 44 473 524 80 re f
+0.10 0.36 0.25 rg 44 473 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 534 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 511 Td (Two rows become a usable table. The unreadable line stays in) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 488 Td (the review list.) Tj ET
+0.08 0.23 0.19 rg 44 412 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 424 Td (SUPPLIED LINE) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 424 Td (EXTRACTED RESULT) Tj ET
+0.95 0.96 0.95 rg 44 378 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 395 Td (0042 Fasteners) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 395 Td ($12.40) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 361 Td (Unreadable line 2) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 361 Td (Check the original) Tj ET
+0.95 0.96 0.95 rg 44 310 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 327 Td (0044 Seal) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 327 Td ($7.90) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 293 Td (Readable rows only) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 293 Td ($20.30) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 244 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 221 Td (Makes incomplete extraction visible. This starts with copied text, not PDF) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 202 Td (scanning.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 7 0 obj
@@ -50,9 +61,9 @@ xref
 0000000191 00000 n 
 0000000266 00000 n 
 0000000334 00000 n 
-0000001992 00000 n 
+0000002263 00000 n 
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-2138
+2409
 %%EOF

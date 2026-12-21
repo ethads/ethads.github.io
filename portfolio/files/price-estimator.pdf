@@ -16,20 +16,33 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
 endobj
 6 0 obj
-<< /Length 1033 >>
+<< /Length 1625 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Trade quote estimator) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Web & QA) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Calculate a transparent price range with integer-cent arithmetic.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ({"hours": 3, "rate": 8500, "materials": 2400, "contingencyPct": 10}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 563 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 543 Td ({"labour": "$255.00", "materials": "$24.00", "range": ["$279.00", "$306.90"]}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 506 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 488 Td (Estimator prototype, not a binding quote or GST calculation.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  WEB & QA) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (I need to show how a quote adds up) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 656 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 632 Td (A three-hour job needs materials. The customer wants a range before) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 613 Td (booking.) Tj ET
+0.90 0.96 0.93 rg 44 500 524 80 re f
+0.10 0.36 0.25 rg 44 500 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 561 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 538 Td (The estimate is $279-$306.90, with labour and materials shown) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 515 Td (separately.) Tj ET
+0.08 0.23 0.19 rg 44 439 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 451 Td (COST COMPONENT) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 451 Td (DEMO AMOUNT) Tj ET
+0.95 0.96 0.95 rg 44 405 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 422 Td (Labour: 3 hours at $85) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 422 Td ($255.00) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 388 Td (Materials) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 388 Td ($24.00) Tj ET
+0.95 0.96 0.95 rg 44 337 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 354 Td (Allowance at the upper end) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 354 Td ($27.90) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 305 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 282 Td (Makes the range explainable. It is not a quote and does not calculate GST.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 7 0 obj
@@ -44,9 +57,9 @@ xref
 0000000191 00000 n 
 0000000266 00000 n 
 0000000334 00000 n 
-0000001419 00000 n 
+0000002011 00000 n 
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-1565
+2157
 %%EOF

@@ -16,21 +16,32 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
 endobj
 6 0 obj
-<< /Length 1125 >>
+<< /Length 1625 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Duplicate webhook guard) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Automation) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Keep one event per stable ID; route inconsistent replays to review.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 618 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 598 Td ([{"id": "e1", "amount": 100}, {"id": "e1", "amount": 100}, {"id": "e2", "amount": 200},) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 586 Td ({"id": "e2", "amount": 250}]) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 551 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 531 Td ({"accepted": ["e1"], "identicalReplays": 1, "review": ["e2"]}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 494 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 476 Td (A local model of duplicate handling, not a live webhook endpoint.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  AUTOMATION) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (One enquiry keeps creating two jobs) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 656 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 632 Td (A booking notification arrives twice. Another arrives twice with different) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 613 Td (amounts.) Tj ET
+0.90 0.96 0.93 rg 44 500 524 80 re f
+0.10 0.36 0.25 rg 44 500 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 561 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 538 Td (One event goes through; the conflicting event waits for) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 515 Td (review.) Tj ET
+0.08 0.23 0.19 rg 44 439 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 451 Td (WHAT ARRIVED) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 451 Td (WHAT HAPPENS NEXT) Tj ET
+0.95 0.96 0.95 rg 44 405 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 422 Td (Identical repeat) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 422 Td (Ignore the extra copy) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 388 Td (Same event ID, different) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 372 Td (amounts) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 388 Td (Ask someone to check) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 323 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 300 Td (Prevents two jobs being opened from the same notification without guessing) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 281 Td (which amount is right.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 7 0 obj
@@ -45,9 +56,9 @@ xref
 0000000191 00000 n 
 0000000266 00000 n 
 0000000334 00000 n 
-0000001511 00000 n 
+0000002011 00000 n 
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-1657
+2157
 %%EOF

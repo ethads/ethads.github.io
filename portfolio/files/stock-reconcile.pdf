@@ -16,25 +16,33 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
 endobj
 6 0 obj
-<< /Length 1562 >>
+<< /Length 1644 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Compare stock counts) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Data & spreadsheets) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Compare system and counted stock by exact SKU, flag duplicate or missing counts, and expose) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 641 Td (unexpected stock.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 602 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 582 Td ({"system": [{"sku": "0007", "qty": 8}, {"sku": "0008", "qty": 1}, {"sku": "0009", "qty":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 570 Td (2}], "counted": [{"sku": "0007", "qty": 5}, {"sku": "0008", "qty": 1}, {"sku": "0010",) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 558 Td ("qty": 4}]}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 523 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 503 Td ({"variances": [{"sku": "0007", "system": 8, "counted": 5, "delta": -3}], "matched": 1,) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 491 Td ("exceptions": [{"sku": "0009", "reason": "not counted"}, {"sku": "0010", "reason": "not in) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 479 Td (system"}]}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 442 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 424 Td (Runs on fictional inputs; no live records or connected systems.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  DATA & SPREADSHEETS) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (What's on the shelf doesn't match the) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 679 Td (spreadsheet) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 629 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 605 Td (The shelves and stock spreadsheet disagree after a count.) Tj ET
+0.90 0.96 0.93 rg 44 515 524 57 re f
+0.10 0.36 0.25 rg 44 515 4 57 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 553 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 530 Td (One shortage and two records that need checking stand out.) Tj ET
+0.08 0.23 0.19 rg 44 454 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 466 Td (STOCK CODE) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 466 Td (WHAT THE COUNT FOUND) Tj ET
+0.95 0.96 0.95 rg 44 420 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 437 Td (0007) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 437 Td (Expected 8, counted 5: short 3) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 403 Td (0009) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 403 Td (No count recorded) Tj ET
+0.95 0.96 0.95 rg 44 352 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 369 Td (0010) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 369 Td (Counted but missing from the system) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 320 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 297 Td (Makes adjustment decisions reviewable and keeps leading zeroes on stock) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 278 Td (codes.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 7 0 obj
@@ -49,9 +57,9 @@ xref
 0000000191 00000 n 
 0000000266 00000 n 
 0000000334 00000 n 
-0000001948 00000 n 
+0000002030 00000 n 
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-2094
+2176
 %%EOF

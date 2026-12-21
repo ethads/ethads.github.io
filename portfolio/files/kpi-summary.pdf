@@ -16,24 +16,35 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
 endobj
 6 0 obj
-<< /Length 1523 >>
+<< /Length 1819 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Create a quote-to-invoice KPI snapshot) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Data & spreadsheets) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Calculate acceptance and payment collection using explicit denominators; return null when) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 641 Td (the rate cannot be computed.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 602 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 582 Td ([{"quote": "accepted", "invoiced": 17000, "paid": 9000}, {"quote": "accepted", "invoiced":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 570 Td (3000, "paid": 3000}, {"quote": "declined", "invoiced": 0, "paid": 0}, {"quote": "open",) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 558 Td ("invoiced": 0, "paid": 0}]) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 523 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 503 Td ({"quotes": 4, "decided": 3, "accepted": 2, "acceptancePct": 66.7, "invoicedCents": 20000,) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 491 Td ("paidCents": 12000, "outstandingCents": 8000, "collectionPct": 60}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 454 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 436 Td (Calculated from sample rows; not live business performance.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  DATA & SPREADSHEETS) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (How many quotes did we win, and what's) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 679 Td (still unpaid?) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 629 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 605 Td (The owner wants to know how many decided quotes were won and how much) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 586 Td (invoiced money remains unpaid.) Tj ET
+0.90 0.96 0.93 rg 44 473 524 80 re f
+0.10 0.36 0.25 rg 44 473 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 534 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 511 Td (Two of three decided quotes were won. $80 of $200 invoiced) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 488 Td (remains unpaid.) Tj ET
+0.08 0.23 0.19 rg 44 412 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 424 Td (MEASURE) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 424 Td (WHAT THE REPORT SHOWS) Tj ET
+0.95 0.96 0.95 rg 44 378 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 395 Td (Decided quotes accepted) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 395 Td (2 of 3 \(66.7%\)) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 361 Td (Money collected) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 361 Td ($120 of $200 \(60%\)) Tj ET
+0.95 0.96 0.95 rg 44 310 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 327 Td (Still outstanding) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 327 Td ($80) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 278 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 255 Td (Shows the denominators behind the percentages and keeps undecided quotes) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 236 Td (out of the close rate.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 7 0 obj
@@ -48,9 +59,9 @@ xref
 0000000191 00000 n 
 0000000266 00000 n 
 0000000334 00000 n 
-0000001909 00000 n 
+0000002205 00000 n 
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-2055
+2351
 %%EOF

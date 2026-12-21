@@ -16,26 +16,35 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Courier >>
 endobj
 6 0 obj
-<< /Length 1779 >>
+<< /Length 1762 >>
 stream
-0.08 0.23 0.19 rg 0 750 612 42 re f
-1 1 1 rg BT /F4 12 Tf 44 766 Td (WORK SAMPLE  /  FICTIONAL DEMONSTRATION) Tj ET
-0.10 0.14 0.13 rg BT /F4 22 Tf 44 712 Td (Match jobs to invoices) Tj ET
-0.08 0.32 0.23 rg BT /F4 12 Tf 44 688 Td (Data & spreadsheets) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 657 Td (Match on job ID, report missing or multiple invoices, and retain unknown invoice references) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 641 Td (for review.) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 602 Td (INPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 582 Td ({"jobs": [{"id": "J-01", "expected": 7200}, {"id": "J-02", "expected": 12500}, {"id":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 570 Td ("J-03", "expected": 9000}], "invoices": [{"id": "I-11", "job": "J-01", "amount": 7200},) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 558 Td ({"id": "I-12", "job": "J-03", "amount": 9000}, {"id": "I-13", "job": "J-03", "amount":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 546 Td (9000}, {"id": "I-14", "job": "J-99", "amount": 3200}]}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 511 Td (VERIFIED FIXTURE OUTPUT) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 491 Td ({"matched": [{"job": "J-01", "invoice": "I-11"}], "exceptions": [{"job": "J-02", "reason":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 479 Td ("missing"}, {"job": "J-03", "reason": "multiple", "invoices": ["I-12", "I-13"]}, {"job":) Tj ET
-0.10 0.14 0.13 rg BT /F5 9 Tf 44 467 Td ("J-99", "invoice": "I-14", "reason": "unknown job"}]}) Tj ET
-0.08 0.32 0.23 rg BT /F4 11 Tf 44 430 Td (WHAT THIS DOES NOT PROVE) Tj ET
-0.10 0.14 0.13 rg BT /F3 11 Tf 44 412 Td (Runs on fictional inputs; no live records or connected systems.) Tj ET
-0.10 0.14 0.13 rg BT /F3 9 Tf 44 39 Td (Invented inputs, not client work. No customer systems or data were used.) Tj ET
+0.08 0.23 0.19 rg 0 745 612 47 re f
+1 1 1 rg BT /F4 11 Tf 44 765 Td (FICTIONAL WORK SAMPLE  /  DATA & SPREADSHEETS) Tj ET
+0.10 0.14 0.13 rg BT /F4 24 Tf 44 706 Td (Did we invoice every job we finished?) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 656 Td (THE PROBLEM) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 632 Td (Four invoices don't line up neatly with three completed jobs.) Tj ET
+0.90 0.96 0.93 rg 44 519 524 80 re f
+0.10 0.36 0.25 rg 44 519 4 80 re f
+0.08 0.32 0.23 rg BT /F4 10 Tf 60 580 Td (THE RESULT) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 557 Td (One match is confirmed. Three exceptions show the office what) Tj ET
+0.10 0.14 0.13 rg BT /F4 15 Tf 60 534 Td (to check.) Tj ET
+0.08 0.23 0.19 rg 44 458 524 32 re f
+1 1 1 rg BT /F4 10 Tf 55 470 Td (JOB OR INVOICE) Tj ET
+1 1 1 rg BT /F4 10 Tf 280 470 Td (WHAT THE CHECK FOUND) Tj ET
+0.95 0.96 0.95 rg 44 424 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 441 Td (Job J-01) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 441 Td (Matched invoice I-11) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 407 Td (Job J-02) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 407 Td (No invoice found) Tj ET
+0.95 0.96 0.95 rg 44 356 524 34 re f
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 373 Td (Job J-03) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 373 Td (Two invoices found) Tj ET
+0.10 0.14 0.13 rg BT /F4 11 Tf 55 339 Td (Invoice I-14) Tj ET
+0.10 0.14 0.13 rg BT /F3 11 Tf 280 339 Td (No known job) Tj ET
+0.08 0.32 0.23 rg BT /F4 10 Tf 44 290 Td (WHY IT MATTERS) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 267 Td (Stops the office chasing payment on a job that might never have been) Tj ET
+0.10 0.14 0.13 rg BT /F3 13 Tf 44 248 Td (invoiced.) Tj ET
+0.10 0.14 0.13 rg BT /F3 10 Tf 44 49 Td (Invented data. No customer systems or records were used.) Tj ET
 endstream
 endobj
 7 0 obj
@@ -50,9 +59,9 @@ xref
 0000000191 00000 n 
 0000000266 00000 n 
 0000000334 00000 n 
-0000002165 00000 n 
+0000002148 00000 n 
 trailer
 << /Size 8 /Root 1 0 R >>
 startxref
-2311
+2294
 %%EOF
