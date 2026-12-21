@@ -1,5 +1,5 @@
 // Buyer-facing summaries of the checked fictional fixtures.
-export const stories=Object.fromEntries(`
+const details=Object.fromEntries(`
 webhook-retries|A booking notification arrives twice. Another arrives twice with different amounts.|One event goes through; the conflicting event waits for review.|What arrived|What happens next|Identical repeat → Ignore the extra copy; Same event ID, different amounts → Ask someone to check|Prevents two jobs being opened from the same notification without guessing which amount is right.
 quote-rescue|Four quotes are open, but only one customer is still waiting for a reminder.|Send one reminder, not four.|Customer response|Office action|Accepted → Hand to the booking owner; No reply → Follow up; Asked to talk → Call back; Disputed → Review before chasing|The office can see who needs a call and who should be left alone.
 lead-routing|Three enquiries land in a shared inbox. One has no postcode.|A plumbing enquiry reaches the right team; the incomplete one stays visible.|Enquiry|Destination|Plumbing with postcode → Plumbing desk; Electrical with no postcode → Manual review; Cleaning with postcode → General enquiries|The team gets an owner for each enquiry instead of relying on someone to notice it.
@@ -48,10 +48,10 @@ spreadsheet-pivot|I need totals by branch without adding them up by hand|spreads
 pdf-text-table|I need a supplier table in a spreadsheet|PDF to Excel convert document copy tables text extraction supplier price list type into spreadsheet
 kpi-summary|How many quotes did we win, and what’s still unpaid?|dashboard quote conversion acceptance overdue unpaid invoice money cash tracking KPI sales
 `.trim().split('\n');
-for(const line of language){
+export const stories=Object.fromEntries(language.map(line=>{
  const [id,headline,search]=line.split('|');
- Object.assign(stories[id],{headline,search});
-}
+ return [id,{...details[id],headline,search}];
+}));
 
 const stop=new Set('a an and are at by can could do does for from get have help how i in is it me my not of on or our some the this to we what when where which who why with would you your'.split(' '));
 function words(s){
